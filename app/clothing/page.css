@@ -1,0 +1,41 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+    font-size: 18px;
+  }
+  th {
+    background-color: #f2f2f2;
+  }
+  nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 22px;
+    background-color: rgb(255, 243, 214);
+    padding: 25px 0;
+  }
+  a {
+    text-decoration: none;
+    color: black;
+  }
+  a:hover {
+    color: rgb(144, 120, 120);
+  }
+  h2{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    padding-top: 20px;
+  }
+  h3 {
+    display: flex;
+    justify-content: center;
+  }
+  #current {
+    color: rgb(144, 120, 120);
+  }
